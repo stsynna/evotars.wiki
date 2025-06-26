@@ -41,12 +41,14 @@ e. Set the source setting FPS to 60 for smoother animation (optional).
 ![image](https://evotars.inferst.com/_next/image?url=%2Fsetup2.png&w=750&q=75)
 
 
-## Using Chat Commands
+## 💬 Using Chat Commands
 
 Note: Enable these under [Evotar Admin Panel](https://evotars.inferst.com) > [Commands](https://evotars.inferst.com/admin/commands)
 
 
-### 🆙 Make Evotar Jump
+### Make Evotar Jump
+
+Do the following to make your evotar jump 🆙.
 
 1. Make sure !jump is enabled as ✅ Active.
 
@@ -54,7 +56,9 @@ Note: Enable these under [Evotar Admin Panel](https://evotars.inferst.com) > [Co
 
 
 
-### 🏃 Make Evotar Dash
+### Make Evotar Dash
+
+Do the following to make your evotar run 🏃.
 
 1. Make sure !dash is enabled as ✅ Active.
 
@@ -62,7 +66,9 @@ Note: Enable these under [Evotar Admin Panel](https://evotars.inferst.com) > [Co
 
 
 
-### 🎭 Change Evotar Skin
+###  Change Evotar Skin
+
+Do the following to change your evotar skin 🎭.
 
 1. Make sure !skin is enabled as ✅ Active.
 
@@ -70,7 +76,9 @@ Note: Enable these under [Evotar Admin Panel](https://evotars.inferst.com) > [Co
 Skins available (these can be selected under 'Skins' section): agent, cat, duck, duck_evil, dude, girl, nerd, nyan, owl, senior, sith, sponge 
 
 
-### 🌈 Change Evotar Color 
+### Change Evotar Color 
+
+Do the following to change your evotar color 🌈.
 
 1. Make sure !color is enabled as ✅ Active.
 
@@ -79,7 +87,7 @@ Suggested colors: White #FFFFFF | Silver #C0C0C0 | Gray #808080 | Black #000000 
 
 
 
-## Using Twitch Channel Points
+## 💰 Using Twitch Channel Points
 
 Note: Create Custom Rewards using Channel Points under [Evotar Admin Panel](https://evotars.inferst.com) > [Twitch Rewards](https://evotars.inferst.com/admin/rewards)
 * Action: Select from the pull-down menu
@@ -87,7 +95,7 @@ Note: Create Custom Rewards using Channel Points under [Evotar Admin Panel](http
 * Cost: How many channel points is needed to redeem this reward
 
 
-### 🆙 Make Evotar Jump
+### Make Evotar Jump
 
 1. Click Add Custom Reward button
 
@@ -100,7 +108,7 @@ Note: Velocity X and Y are optional.
 
 
 
-### 🏃 Make Evotar Dash
+### Make Evotar Dash
 
 1. Click Add Custom Reward button
 
@@ -113,7 +121,7 @@ Note: Force is optional.
 
 
 
-### 🎭 Change Evotar Skin (aka 'Sprite')
+### Change Evotar Skin (aka 'Sprite')
 
 1. Click Add Custom Reward button
 
@@ -128,7 +136,7 @@ Note: Force is optional.
 
 
 
-### 🌈 Change Evotar Color 
+### Change Evotar Color 
 
 1. Click Add Custom Reward button
 
@@ -144,7 +152,7 @@ Suggested colors: White #FFFFFF | Silver #C0C0C0 | Gray #808080 | Black #000000 
 
 
 
-## Hiding Specific Users
+## 🚫 Hiding Specific Users
 
 Note: Set this under [Evotar Admin Panel](https://evotars.inferst.com) > [Settings](https://evotars.inferst.com/admin/settings)
 
