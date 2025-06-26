@@ -149,9 +149,9 @@ Note: After these are enabled, ensure the channel point redemptions are also set
 
 ## 🚫 Hiding Specific Users
 
-You can hide specific users (e.g. bots) from having an evotar: [Evotar Admin Panel](https://evotars.inferst.com) > [Settings](https://evotars.inferst.com/admin/settings)
+You can hide specific users (e.g. bots) from having an evotar to avoid cluttering up the overlay.
 
-1. Under 'Users', type in Twitch username(s) you don't want evotars for. Use space to separate the usernames, e.g. user1 user2 user3
+1. In [Evotar > Settings](https://evotars.inferst.com/admin/settings), under 'Users', type in Twitch username(s) you don't want evotars for. Use space to separate the usernames, e.g. user1 user2 user3
 
 2. Refresh OBS browser source for the changes to take effect. This will reset the overlay.
 
