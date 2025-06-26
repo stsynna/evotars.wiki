@@ -81,7 +81,7 @@ Do the following to change your evotar skin 🎭.
 1. In [Evotar Admin Panel > Commands](https://evotars.inferst.com/admin/commands), ensure that !skin is enabled as ✅ Active.
 
 2. In Twitch stream chat, type !skin and skin name.** Example: `!skin agent`
-Skins available (these can be selected under 'Skins' section): agent, cat, duck, duck_evil, dude, girl, nerd, nyan, owl, senior, sith, sponge 
+[Skins available](https://evotars.inferst.com/admin/skins): agent, cat, duck, duck_evil, dude, girl, nerd, nyan, owl, senior, sith, sponge 
 
 
 ### Change Evotar Color 
@@ -138,7 +138,7 @@ Note: Force is optional.
 2. In the form, select action 'Sprite', fill in the blanks, and click on 'Add reward'.
 * User argument means the redeemer can choose their own.
 * Value means the streamer can limit to certain skins. To allow various skins, use space in between skin names. Example: `cat duck nyan`
-* Skins available (these can be selected under 'Skins' section): agent, cat, duck, duck_evil, dude, girl, nerd, nyan, owl, senior, sith, sponge 
+* [Skins available](https://evotars.inferst.com/admin/skins): agent, cat, duck, duck_evil, dude, girl, nerd, nyan, owl, senior, sith, sponge 
 
 3. Ensure the reward is enabled as ✅ Active.
 
