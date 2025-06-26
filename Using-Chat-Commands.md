@@ -1,17 +1,14 @@
-# Using Chat Commands
-
 Note: Enable these under [Evotar Admin Panel](https://evotars.inferst.com) > [Commands](https://evotars.inferst.com/admin/commands)
 
 
-## 🆙 Make Evotar Jump
+# 🆙 Make Evotar Jump
 
 1. Make sure !jump is enabled as ✅ Active.
 
 2. In Twitch stream chat, type !jump to make the evotar jump.
 
 
-
-## 🏃 Make Evotar Dash
+# 🏃 Make Evotar Dash
 
 1. Make sure !dash is enabled as ✅ Active.
 
@@ -19,7 +16,7 @@ Note: Enable these under [Evotar Admin Panel](https://evotars.inferst.com) > [Co
 
 
 
-## 🎭 Change Evotar Skin
+# 🎭 Change Evotar Skin
 
 1. Make sure !skin is enabled as ✅ Active.
 
@@ -27,7 +24,7 @@ Note: Enable these under [Evotar Admin Panel](https://evotars.inferst.com) > [Co
 Skins available (these can be selected under 'Skins' section): agent, cat, duck, duck_evil, dude, girl, nerd, nyan, owl, senior, sith, sponge 
 
 
-## 🌈 Change Evotar Color 
+# 🌈 Change Evotar Color 
 
 1. Make sure !color is enabled as ✅ Active.
 
